@@ -1,0 +1,14 @@
+@model Product
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<article class="card">
+    <div class="card-body p-4">
+        <a asp-action="Index" class="text-decoration-none">&larr; Back to products</a>
+        <p class="text-muted mt-4 mb-2">@Model.Category</p>
+        <h1 class="display-6">@Model.Name</h1>
+        <p class="fs-5">@Model.Description</p>
+        <p class="h4">@Model.Price.ToString("C")</p>
+    </div>
+</article>
